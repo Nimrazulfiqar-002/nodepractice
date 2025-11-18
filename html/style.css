@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color:rgb(227, 225, 230);
+    color: rgb(0, 0, 0);
+    height: 40px;
+}
+nav{
+    padding-top: 10px;
+     text-align: right;
+     padding-right: 3%;
+}
+nav a{
+   
+    color: rgb(0, 0, 0);
+   text-decoration: none;
+}
+.herosection{
+    height: 70vh;
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+    padding-top: 10%;
+}
+.footer{
+    height: 50vh;
+    background-color: rgb(23, 23, 23);
+    color:whitesmoke;
+}
